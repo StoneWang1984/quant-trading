@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Data cache
+/tmp/
+*.pkl
+
+# Environment
+.env
+
+# Status files (runtime)
+*_status.json
+engine_status.json
+sim_portfolio.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
